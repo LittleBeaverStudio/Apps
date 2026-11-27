@@ -1,11 +1,11 @@
 {
   "app": "invoice-assistant",
   "name": "小河狸发票助手",
-  "latest_version": "1.6.9",
+  "latest_version": "1.8.5",
   "download_url": "https://littlebeaver.short.gy/cFgKOr",
   "direct_download_url": "https://littlebeaver.short.gy/cFgKOr",
-  "release_notes": "修复部分 Windows 电脑安装后首次启动报错（Unhandled exception in script）的问题：启动不再受本机 Python / numpy 环境影响，装好即可直接打开。其余功能与 1.6.8 一致。",
-  "sha256": "F9B5C8243C4BBACD1E7BB916828570B1FB8D2813C063A77BABB3B26A449BA72B",
+  "release_notes": "重磅更新：支持电子税务局数据自动入库。一次登录可同步发票明细（开具/取得）、认证发票、纳税申报表，并批量下载电子发票原件 PDF/OFD/XML；同步记录按公司区分，记住密码更可靠，原件默认勾选，采集流程提速。人工验证时税务局窗口会自动移到屏幕内，并配合声音、标题和托盘提醒。",
+  "sha256": "3D7139466A532F53062BCAA9AF2B79BF08D5B5017698A95446A20A2E1B7B3D76",
   "force_update": false,
   "feedback_url": "https://littlebeaver.top/"
 }
