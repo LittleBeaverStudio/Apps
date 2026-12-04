@@ -1,11 +1,11 @@
 {
   "app": "invoice-assistant",
   "name": "小河狸发票助手",
-  "latest_version": "2.2.7",
+  "latest_version": "2.3.6",
   "download_url": "https://littlebeaver.short.gy/cFgKOr",
   "direct_download_url": "https://littlebeaver.short.gy/cFgKOr",
-  "release_notes": "电子税务局同步体验优化：采集过程静默执行，不再反复弹出税务局窗口；修复右侧统计浮层遮挡下载按钮导致的原件漏下；按月份页签逐一等待表格加载完成，避免整月原件被误判为空；认证发票空属期不再误报导入失败，申报表取件长时间无进展时自动提前结束。",
-  "sha256": "0CB286B882E0A9D49D8E922459E02CFC724C372C4866FCC1FCCAC07B94E3D128",
+  "release_notes": "电子税务局同步适配升级：自动识别注册表中非默认目录安装的 Edge/Chrome，湖北入口统一到 :8443；采集窗口最小化静默运行，仅在登录、人工验证或您主动唤回时才显示；认证发票改为整段属期一次查询并导出全部，按行属期归入台账，购方税号不一致时给出提示；同步无文件时逐项显示原因，不再只给一句笼统提示。",
+  "sha256": "D0D6AC0F89C08DA9EEAA3CBF05BFBD38B5B1BC3A39D1B5EC35E86722F618FD7FC",
   "force_update": false,
   "feedback_url": "https://littlebeaver.top/"
 }
