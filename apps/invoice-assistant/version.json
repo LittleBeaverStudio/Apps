@@ -1,11 +1,14 @@
 {
   "app": "invoice-assistant",
   "name": "小河狸发票助手",
-  "latest_version": "2.3.8",
+  "latest_version": "2.4.2",
   "download_url": "https://littlebeaver.short.gy/cFgKOr",
   "direct_download_url": "https://littlebeaver.short.gy/cFgKOr",
-  "release_notes": "电子税务局同步修复：湖北、安徽入口不再报 HTTP 400（关闭 Chromium 自动化特征、清理被写坏的站点存储后自动重试）；浏览器启动失败时自动清理上次崩溃残留的进程；认证发票改按上一个自然月查询税款所属期，不再出现月份不可选；采集窗口不再显示「不受支持的命令行标记」提示；原件步骤仅在真的缺票时才标警告。",
-  "sha256": "16FF4DD007040DB44CB555ECF894472542E98AABAAED3D7B00FA34570DA0BAE3",
+  "release_notes": "新增软件内一键更新：标题栏出现可更新徽标，点开可看版本与更新说明，下载完成后自动安装并重启；安装包优先从 GitHub Releases 下载，失败自动切换蓝奏云短链。修复检查更新请求因中文 User-Agent 编码失败、一直收不到提醒的问题。新增增值税申报表试行版（一般纳税人）识别与指标取数。",
+  "sha256": "9A3B753CEDD2BB097726EF84E8CC5ADCE86BEA92A388693FB857BB48596CA46D",
   "force_update": false,
-  "feedback_url": "https://littlebeaver.top/"
+  "feedback_url": "https://littlebeaver.top/",
+  "installer_url": "https://github.com/LittleBeaverStudio/Apps/releases/download/invoice-assistant-latest/littlebeaver-invoice-assistant-latest.exe",
+  "lanzou_url": "https://littlebeaver.short.gy/cFgKOr",
+  "lanzou_pwd": "5s3a"
 }
