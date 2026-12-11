@@ -2,13 +2,13 @@
   "app": "invoice-assistant",
   "name": "小河狸发票助手",
   "latest_version": "2.5.8",
-  "download_url": "https://littlebeaver.short.gy/cFgKOr",
-  "direct_download_url": "https://littlebeaver.short.gy/cFgKOr",
+  "download_url": "https://github.com/LittleBeaverStudio/Apps/releases/download/invoice-assistant-latest/littlebeaver-invoice-assistant-v2.5.8.exe",
+  "direct_download_url": "https://github.com/LittleBeaverStudio/Apps/releases/download/invoice-assistant-latest/littlebeaver-invoice-assistant-v2.5.8.exe",
   "release_notes": "新增批量新增公司（一次贴多行名称/税号/类型，按税号自动跳过重复），电子税务局支持同一账号下多公司主体依次同步（登录后勾选名下公司，逐家导入，避免并发冲突与数据串台），修复认证发票导入反写台账勾选状态不稳定的问题、补全可抵扣票种范围；另含同步身份核对、掉线重登提示、日志导出与增值税申报表试行版等稳定性改进。",
   "sha256": "11CFA40029CAB0E106833FB6F1EBC47B252DDE605221B7CD7DB1BAAFD9015212",
   "force_update": false,
   "feedback_url": "https://littlebeaver.top/",
-  "installer_url": "https://github.com/LittleBeaverStudio/Apps/releases/download/invoice-assistant-latest/littlebeaver-invoice-assistant-latest.exe",
+  "installer_url": "https://github.com/LittleBeaverStudio/Apps/releases/download/invoice-assistant-latest/littlebeaver-invoice-assistant-v2.5.8.exe",
   "lanzou_url": "https://littlebeaver.short.gy/cFgKOr",
   "lanzou_pwd": "5s3a"
 }
