@@ -1,14 +1,14 @@
 {
   "app": "invoice-assistant",
   "name": "小河狸发票助手",
-  "latest_version": "2.6.0",
-  "download_url": "https://github.com/LittleBeaverStudio/Apps/releases/download/invoice-assistant-latest/littlebeaver-invoice-assistant-v2.6.0.exe",
-  "direct_download_url": "https://github.com/LittleBeaverStudio/Apps/releases/download/invoice-assistant-latest/littlebeaver-invoice-assistant-v2.6.0.exe",
-  "release_notes": "多公司同步的「选择要同步的公司」弹层新增全选与取消全选按钮，并实时显示已选公司数，名下主体多时一键勾选更省事；升级提醒界面收敛为版本号后的胶囊提示，去掉顶部横幅，深浅色主题均做了适配。",
-  "sha256": "91B7F5B211D0BFEE319A6BF71FE57DD5ED01C6EBD21D5A187E23A65C6059F514",
+  "latest_version": "2.6.1",
+  "download_url": "https://github.com/LittleBeaverStudio/Apps/releases/download/invoice-assistant-latest/littlebeaver-invoice-assistant-v2.6.1.exe",
+  "direct_download_url": "https://github.com/LittleBeaverStudio/Apps/releases/download/invoice-assistant-latest/littlebeaver-invoice-assistant-v2.6.1.exe",
+  "release_notes": "修复升级安装后旧界面与新界面两个窗口并存的问题，升级完成只留一个干净窗口；电子税务局需要人工验证时按窗口标题精准找到该用的浏览器窗口，多个 Edge/Chrome 窗口并存也不会唤错；广东站打开「发票业务」落到登录页时自动换标签重试，避免白等一轮。",
+  "sha256": "3553063966288B8305733028166F019DE79E1Eec628761BA848E30E1D663BDD6",
   "force_update": false,
   "feedback_url": "https://littlebeaver.top/",
-  "installer_url": "https://github.com/LittleBeaverStudio/Apps/releases/download/invoice-assistant-latest/littlebeaver-invoice-assistant-v2.6.0.exe",
+  "installer_url": "https://github.com/LittleBeaverStudio/Apps/releases/download/invoice-assistant-latest/littlebeaver-invoice-assistant-v2.6.1.exe",
   "lanzou_url": "https://littlebeaver.short.gy/cFgKOr",
   "lanzou_pwd": "5s3a"
 }
