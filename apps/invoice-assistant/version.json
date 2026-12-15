@@ -1,14 +1,14 @@
 {
   "app": "invoice-assistant",
   "name": "小河狸发票助手",
-  "latest_version": "2.6.1",
-  "download_url": "https://github.com/LittleBeaverStudio/Apps/releases/download/invoice-assistant-latest/littlebeaver-invoice-assistant-v2.6.1.exe",
-  "direct_download_url": "https://github.com/LittleBeaverStudio/Apps/releases/download/invoice-assistant-latest/littlebeaver-invoice-assistant-v2.6.1.exe",
-  "release_notes": "修复升级安装后旧界面与新界面两个窗口并存的问题，升级完成只留一个干净窗口；电子税务局需要人工验证时按窗口标题精准找到该用的浏览器窗口，多个 Edge/Chrome 窗口并存也不会唤错；广东站打开「发票业务」落到登录页时自动换标签重试，避免白等一轮。",
-  "sha256": "3553063966288B8305733028166F019DE79E1Eec628761BA848E30E1D663BDD6",
+  "latest_version": "2.6.3",
+  "download_url": "https://github.com/LittleBeaverStudio/Apps/releases/download/invoice-assistant-latest/littlebeaver-invoice-assistant-v2.6.3.exe",
+  "direct_download_url": "https://github.com/LittleBeaverStudio/Apps/releases/download/invoice-assistant-latest/littlebeaver-invoice-assistant-v2.6.3.exe",
+  "release_notes": "申报表取数新增两类：残疾人就业保障金缴费申报表、财产和行为税纳税申报表（含应补退金额与税种明细）。电子税务局办税浏览器支持「自定义路径」，可指定 Chromium 内核浏览器 exe（360 极速、QQ 浏览器等）。同步稳定性：登录态失效时同一次会话最多请用户验证一次、验证后自动续跑；切换企业后自动关掉上一家残留的发票/数字账户标签，避免串台；登录页加载慢时延长等待；清理缓存不再误删 SSO ticket 导致新标签掉登录；同步日志增加步骤结果汇总与逐条失败原因。升级安装改为轮询确认旧进程真正退出，避免覆盖文件时报「拒绝访问」。",
+  "sha256": "85DA1360AF39EB7486D642CB0E05360D3A78C6943F7C50AA22D4F4EEA2B85EB6",
   "force_update": false,
   "feedback_url": "https://littlebeaver.top/",
-  "installer_url": "https://github.com/LittleBeaverStudio/Apps/releases/download/invoice-assistant-latest/littlebeaver-invoice-assistant-v2.6.1.exe",
+  "installer_url": "https://github.com/LittleBeaverStudio/Apps/releases/download/invoice-assistant-latest/littlebeaver-invoice-assistant-v2.6.3.exe",
   "lanzou_url": "https://littlebeaver.short.gy/cFgKOr",
   "lanzou_pwd": "5s3a"
 }
