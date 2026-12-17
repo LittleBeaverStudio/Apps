@@ -1,12 +1,13 @@
 {
     "app": "financial-assistant",
     "name": "小河狸财报助手",
-    "latest_version": "1.9.9",
-    "release_notes": "新增财务体检：报表勾稽校验、指标预警、科目环比波动；界面改为独立桌面窗口，关闭后常驻系统托盘；界面视觉整体换新，支持深浅色主题；AI 助手悬浮球可拖动。",
+    "latest_version": "2.1.0",
+    "release_notes": "安装包版升级方式对齐发票助手：发现新版本时改为标题栏版本号旁的「可更新」胶囊提醒，点开可查看更新说明和下载进度；点「立即更新」后自动下载并校验安装包，静默安装完成后自动关闭旧窗口并打开新版本，不再弹出安装向导。同步更新版权及学习交流说明。",
     "store_url": "https://apps.microsoft.com/detail/9PG13VD7JTGC?hl=zh-cn&gl=CN&ocid=pdpshare",
+    "installer_url": "https://github.com/LittleBeaverStudio/Apps/releases/download/financial-assistant-latest/littlebeaver-financial-assistant-latest.exe",
     "direct_download_url": "https://github.com/LittleBeaverStudio/Apps/releases/download/financial-assistant-latest/littlebeaver-financial-assistant-latest.exe",
     "download_url": "https://littlebeaver.short.gy/VHBCeR",
-    "sha256": "20BBF9E9D4328F8E8BC05580697A55340D1E581C2FDC54C084DFB212A62A9A63",
+    "sha256": "43ADD7A898AD25C59131CCDF3F780D7A1E77F5F77936C0DDF3CB82A179540D95",
     "force_update": false,
     "feedback_url": "https://github.com/LittleBeaverStudio/Feedback/issues"
 }
