@@ -1,14 +1,14 @@
 {
   "app": "invoice-assistant",
   "name": "小河狸发票助手",
-  "latest_version": "2.6.7",
-  "download_url": "https://github.com/LittleBeaverStudio/Apps/releases/download/invoice-assistant-latest/littlebeaver-invoice-assistant-v2.6.7.exe",
-  "direct_download_url": "https://github.com/LittleBeaverStudio/Apps/releases/download/invoice-assistant-latest/littlebeaver-invoice-assistant-v2.6.7.exe",
-  "release_notes": "新增财务报表申报与同步：支持手工导入资产负债表、利润表、现金流量表 PDF，支持从电子税务局自动同步季度/年度财务报表，申报数据新增「财务报表-季」「财务报表-年」页签。新增税务风险自查：24 项精选指标（参考国税发〔2005〕43 号），覆盖资产负债率、存货周转率、成本费用利润率、进项税金控制额、两税收入差异、企业所得税税负率与贡献率、应付账款变动率、其他应收款占比、取票率等，逐项给出当前值、参考阈值、数据期间、口径与建议；面板去掉序号列，筛选改为方形分段按钮。",
-  "sha256": "F96D6C9FC1ACC9BE9F32658F9493932650FB3B3B3EE3EE6B38178F230B55B9C9",
+  "latest_version": "2.6.8",
+  "download_url": "https://github.com/LittleBeaverStudio/Apps/releases/download/invoice-assistant-latest/littlebeaver-invoice-assistant-v2.6.8.exe",
+  "direct_download_url": "https://github.com/LittleBeaverStudio/Apps/releases/download/invoice-assistant-latest/littlebeaver-invoice-assistant-v2.6.8.exe",
+  "release_notes": "修复电子税务局导出的发票 Excel 工作表标签带数字时无法导入的问题：当工作表名为「信息汇总表1」「发票基础信息1」「建筑服务1」等带序号或副本字样的形式时，导入和电子税务局同步都会自动识别并正常导入，导入结果中会提示识别情况。",
+  "sha256": "F39321B81B8883EA5C682DC1FD8910E84DB156A5A914D52BBD63D5D867CBCB1B",
   "force_update": false,
   "feedback_url": "https://littlebeaver.top/",
-  "installer_url": "https://github.com/LittleBeaverStudio/Apps/releases/download/invoice-assistant-latest/littlebeaver-invoice-assistant-v2.6.7.exe",
+  "installer_url": "https://github.com/LittleBeaverStudio/Apps/releases/download/invoice-assistant-latest/littlebeaver-invoice-assistant-v2.6.8.exe",
   "lanzou_url": "https://littlebeaver.short.gy/cFgKOr",
   "lanzou_pwd": "5s3a"
 }
