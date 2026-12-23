@@ -1,0 +1,12 @@
+{
+  "app": "fund-assistant",
+  "name": "小河狸资金助手",
+  "latest_version": "1.8.7",
+  "release_notes": "北京银行修复：日期控件自动设置起止日期、电子回单页自动按同一起止日期查询，示范和同步不再卡在第 2 步。回单按交易流水号+金额去重，所有银行重复导入的流水/回单都会自动跳过，历史重复回单在启动时自动合并。同步界面提示大幅精简，去掉重复提示和浏览器路径提示。其他银行首次示范提示补充电子回单页日期说明。安装包直装版新增标题栏升级提醒和一键自动更新。",
+  "installer_url": "https://github.com/LittleBeaverStudio/Apps/releases/download/fund-assistant-latest/littlebeaver-fund-assistant-latest.exe",
+  "direct_download_url": "https://github.com/LittleBeaverStudio/Apps/releases/download/fund-assistant-latest/littlebeaver-fund-assistant-latest.exe",
+  "download_url": "https://github.com/LittleBeaverStudio/Apps/releases/tag/fund-assistant-latest",
+  "sha256": "EA2A8B6F48F933434AD868CFFC10DDDF12EAFE762EDE66A9B478C5A1B1D256F9",
+  "force_update": false,
+  "feedback_url": "https://github.com/LittleBeaverStudio/Feedback/issues"
+}
