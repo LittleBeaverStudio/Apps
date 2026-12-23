@@ -1,14 +1,14 @@
 {
   "app": "invoice-assistant",
   "name": "小河狸发票助手",
-  "latest_version": "2.6.8",
-  "download_url": "https://github.com/LittleBeaverStudio/Apps/releases/download/invoice-assistant-latest/littlebeaver-invoice-assistant-v2.6.8.exe",
-  "direct_download_url": "https://github.com/LittleBeaverStudio/Apps/releases/download/invoice-assistant-latest/littlebeaver-invoice-assistant-v2.6.8.exe",
-  "release_notes": "修复电子税务局导出的发票 Excel 工作表标签带数字时无法导入的问题：当工作表名为「信息汇总表1」「发票基础信息1」「建筑服务1」等带序号或副本字样的形式时，导入和电子税务局同步都会自动识别并正常导入，导入结果中会提示识别情况。",
-  "sha256": "F39321B81B8883EA5C682DC1FD8910E84DB156A5A914D52BBD63D5D867CBCB1B",
+  "latest_version": "2.7.1",
+  "download_url": "https://github.com/LittleBeaverStudio/Apps/releases/download/invoice-assistant-latest/littlebeaver-invoice-assistant-v2.7.1.exe",
+  "direct_download_url": "https://github.com/LittleBeaverStudio/Apps/releases/download/invoice-assistant-latest/littlebeaver-invoice-assistant-v2.7.1.exe",
+  "release_notes": "申报表归档库全新升级：按申报表种类内置官方完整表单目录，当前公司导入过哪类才显示哪类，未导入的表单置灰标注；选「全部表单」只显示合并后的整张申报表，数据与原件均可一次查看/导出整张（主表+附表），选单个表单则只显示并只打开该表单；修复小规模纳税人申报表的附列资料、减免税明细表被显示成一般纳税人附表的问题；新增申报表原文留存重复自动去重。",
+  "sha256": "E948702021A741C36085245A46EB48D5068861FFBB43073EC151EBBCC24ACD5B",
   "force_update": false,
   "feedback_url": "https://littlebeaver.top/",
-  "installer_url": "https://github.com/LittleBeaverStudio/Apps/releases/download/invoice-assistant-latest/littlebeaver-invoice-assistant-v2.6.8.exe",
+  "installer_url": "https://github.com/LittleBeaverStudio/Apps/releases/download/invoice-assistant-latest/littlebeaver-invoice-assistant-v2.7.1.exe",
   "lanzou_url": "https://littlebeaver.short.gy/cFgKOr",
   "lanzou_pwd": "5s3a"
 }
