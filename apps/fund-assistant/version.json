@@ -1,12 +1,12 @@
 {
   "app": "fund-assistant",
   "name": "小河狸资金助手",
-  "latest_version": "1.8.9",
-  "release_notes": "网银同步修复：红塔银行流水现在能正确识别「付款账号」列里的本方账号，自动核验并写入台账；回单等下载增加下载目录兜底，不再漏文件，结束同步不再误报进程退出。农业银行登录后跳转到 cbank.abchina.com.cn 的操作可正常记录并接收导出文件。单独导入回单 PDF 时，一页上下两张会自动拆成两张单页，金额各自正确，历史已导入记录启动时自动修复。",
+  "latest_version": "1.9.0",
+  "release_notes": "红塔银行：点「回单下载」弹出新窗口预览的 PDF 回单会自动收取，无需再点保存；流水收完即可继续导出回单。换日期重放时自动进入查询页并能填写红塔只读日期框，不再卡在第一步。农业银行带横杠的账号（如 12-12345）可直接填写并自动核验入账。回单自动入账不再占用数据库写锁，修复偶发 database is locked。",
   "installer_url": "https://github.com/LittleBeaverStudio/Apps/releases/download/fund-assistant-latest/littlebeaver-fund-assistant-latest.exe",
   "direct_download_url": "https://github.com/LittleBeaverStudio/Apps/releases/download/fund-assistant-latest/littlebeaver-fund-assistant-latest.exe",
   "download_url": "https://github.com/LittleBeaverStudio/Apps/releases/tag/fund-assistant-latest",
-  "sha256": "02B492C1AC0290D7BB91AE39182899952C6A6043F33DDC70F2046B79E40E2D53",
+  "sha256": "847C094CEDE2FD83A0ADDE8047F445A34844E2FAEF191DD5036A97F5E86EC4BD",
   "force_update": false,
   "feedback_url": "https://github.com/LittleBeaverStudio/Feedback/issues"
 }
