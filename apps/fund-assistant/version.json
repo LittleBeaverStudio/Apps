@@ -1,12 +1,12 @@
 {
   "app": "fund-assistant",
   "name": "小河狸资金助手",
-  "latest_version": "1.8.8",
-  "release_notes": "网银同步修复：修复点「开始同步」后几秒就结束、运行日志提示「本次还没有同步任务」的问题——任务启动时即记录账户信息，同步进程异常退出会明确显示「已失败」，并可直接查看 / 导出运行日志。Microsoft Store 版改用与安装包版一致的数据目录，网银同步子进程不再找不到任务文件、打不开网银窗口；升级后原有数据自动保留，无需重装或重新登录。",
+  "latest_version": "1.8.9",
+  "release_notes": "网银同步修复：红塔银行流水现在能正确识别「付款账号」列里的本方账号，自动核验并写入台账；回单等下载增加下载目录兜底，不再漏文件，结束同步不再误报进程退出。农业银行登录后跳转到 cbank.abchina.com.cn 的操作可正常记录并接收导出文件。单独导入回单 PDF 时，一页上下两张会自动拆成两张单页，金额各自正确，历史已导入记录启动时自动修复。",
   "installer_url": "https://github.com/LittleBeaverStudio/Apps/releases/download/fund-assistant-latest/littlebeaver-fund-assistant-latest.exe",
   "direct_download_url": "https://github.com/LittleBeaverStudio/Apps/releases/download/fund-assistant-latest/littlebeaver-fund-assistant-latest.exe",
   "download_url": "https://github.com/LittleBeaverStudio/Apps/releases/tag/fund-assistant-latest",
-  "sha256": "4DF8B5E92DE292232287D2485232C1213BB19285D134FD12E3A4279CB439B353",
+  "sha256": "02B492C1AC0290D7BB91AE39182899952C6A6043F33DDC70F2046B79E40E2D53",
   "force_update": false,
   "feedback_url": "https://github.com/LittleBeaverStudio/Feedback/issues"
 }
