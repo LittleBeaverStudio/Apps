@@ -1,12 +1,12 @@
 {
   "app": "thesis-assistant",
   "name": "小河狸论文助手",
-  "latest_version": "1.6.5",
-  "release_notes": "新增应用内自动更新：检测到新版本后，左下角账号右侧会出现一个小提示，点击即可下载安装包、校验完整性并自动完成升级与重启（微软商店版由商店负责更新）。客服邮箱统一为 support@littlebeaver.top。",
+  "latest_version": "1.6.6",
+  "release_notes": "电脑端新增全局检索（顶栏搜索框，Ctrl+K）：一次检索文献库全文（标题、作者、摘要、笔记、批注、阅读版正文与 PDF 原文）以及论文项目、章节标题、正文与备注，点击结果可直接打开阅读并定位命中页、打开文献详情或在写作台打开对应章节。写作台「大纲目录」新增章节检索框，可按关键词过滤章节标题、正文与备注。",
   "installer_url": "https://github.com/LittleBeaverStudio/Apps/releases/download/thesis-assistant-latest/littlebeaver-thesis-assistant-latest.exe",
   "direct_download_url": "https://github.com/LittleBeaverStudio/Apps/releases/download/thesis-assistant-latest/littlebeaver-thesis-assistant-latest.exe",
   "download_url": "https://github.com/LittleBeaverStudio/Apps/releases/tag/thesis-assistant-latest",
-  "sha256": "BB6AA5EC666F35F64611D8E0D79C1887F6108C33086F2FB93BD48F5E2B897DB3",
+  "sha256": "AC84B589B98A269A2A9546CB7576332AF785B168CC463DB6EE43D0E6B917E535",
   "force_update": false,
   "feedback_url": "https://github.com/LittleBeaverStudio/Feedback/issues"
 }
