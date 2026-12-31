@@ -1,12 +1,12 @@
 {
   "app": "thesis-assistant",
   "name": "小河狸论文助手",
-  "latest_version": "1.6.6",
-  "release_notes": "电脑端新增全局检索（顶栏搜索框，Ctrl+K）：一次检索文献库全文（标题、作者、摘要、笔记、批注、阅读版正文与 PDF 原文）以及论文项目、章节标题、正文与备注，点击结果可直接打开阅读并定位命中页、打开文献详情或在写作台打开对应章节。写作台「大纲目录」新增章节检索框，可按关键词过滤章节标题、正文与备注。",
+  "latest_version": "1.6.7",
+  "release_notes": "修复手机端在 Safari 里从微信打开仍提示「请从电脑端…复制链接」：手机页读取链接里的 #key 后会把地址栏换成 #projects，之后在微信里点「在 Safari 中打开」或复制地址，带过去的链接里已经没有 key（Safari 的本地存储又和微信内置浏览器互相隔离），所以打不开。现在手机端直接认可 Tailscale Serve 注入的 tailnet 身份（Tailscale-User-Login 请求头，客户端伪造的同名头会被 Tailscale 剥掉，手机服务只监听 127.0.0.1）：只要手机连着 Tailscale，Safari 从微信转发、复制地址、书签、主屏幕图标等任意入口打开都免 key 登录；原有 #key 链接、X-Mobile-Key 请求头与 Cookie 方式继续兼容。",
   "installer_url": "https://github.com/LittleBeaverStudio/Apps/releases/download/thesis-assistant-latest/littlebeaver-thesis-assistant-latest.exe",
   "direct_download_url": "https://github.com/LittleBeaverStudio/Apps/releases/download/thesis-assistant-latest/littlebeaver-thesis-assistant-latest.exe",
   "download_url": "https://github.com/LittleBeaverStudio/Apps/releases/tag/thesis-assistant-latest",
-  "sha256": "AC84B589B98A269A2A9546CB7576332AF785B168CC463DB6EE43D0E6B917E535",
+  "sha256": "457B4B04F6180DBBE83039E3013363CBC12C337573C6EB6426469396AD795850",
   "force_update": false,
   "feedback_url": "https://github.com/LittleBeaverStudio/Feedback/issues"
 }
